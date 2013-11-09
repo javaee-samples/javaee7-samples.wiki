@@ -21,7 +21,7 @@ Instructions to run the sample on WildFly 8 and GlassFish 4 are [explained here]
 
 ## Modus Operandi
 
-1. Assign an [issue](https://github.com/arun-gupta/javaee7-samples/issues?labels=hackergarten&page=1&state=open) to yourself. Feel free to pair program.
+1. [Issues](https://github.com/arun-gupta/javaee7-samples/issues?labels=hackergarten&page=1&state=open) have been filed to convert/create unit tests for a technology. Assign an issue to yourself, if not already taken, and start working.
 2. Create unit tests for one sample and send a pull request.
 3. Once the pull request is merged, convert rest of the tests. Feel free to send intermediate pull requests.
 
