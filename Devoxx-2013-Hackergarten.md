@@ -2,16 +2,17 @@ Welcome to Devoxx 2013 Hackergarten!
 
 Are you ready to learn Java EE 7 and give back ? One of the easiest way is to create unit tests. And now you've the opportunity to help!
 
-There is no better way to understand a technology than looking at simple _Hello World_ samples. [Java EE 7 Samples](http://github.com/arun-gupta/javaee7-samples) provide a comprehensive resource to under new and updated technologies in Java EE 7. Most of them have ``index.jsp`` that invoke ``TestServlet``. The actual usage of technology is in the ``processRequest`` (which is called from the ``doGet`` of ``TestServlet``).
+There is no better way to understand a technology than looking at simple _Hello World_ samples. [Java EE 7 Samples](http://github.com/arun-gupta/javaee7-samples) provide a comprehensive resource to new and updated technologies in Java EE 7. Most of them have ``index.jsp`` that invoke ``TestServlet``. The actual usage of technology is in the ``processRequest`` method which is called from the ``doGet`` method.
 
-The goal of this hackergarten is to convert each usage into one or more unit tests. Of course, you can add more unit tests too :)
+The goal of this hackergarten is to convert each usage into one or more unit tests. Of course, you can add more tests too :)
 
-Instructions to run the sample are [explained here](https://github.com/arun-gupta/javaee7-samples/blob/master/README.md). Send a pull request after unit tests are ready.
+Instructions to run the sample on WildFly 8 and GlassFish 4 are [explained here](https://github.com/arun-gupta/javaee7-samples/blob/master/README.md). Send a pull request after unit tests are ready.
 
 ## Expected Goals
 1. Create unit tests by converting ``TestServlet`` to JUnit tests. For the converted unit tests, delete ``index.jsp``, ``TestServlet``, and other related artifacts.
 2. Add new unit tests not covered by existing ``TestServlet``.
-3. Test them by running on WildFly beta2 snapshot ([JIRA](https://issues.jboss.org/browse/WFLY)) and GlassFish 4 ([JIRA](https://java.net/jira/browse/GLASSFISH)).
+3. Test them by running on WildFly beta2 snapshot and GlassFish 4.
+4. File bugs in [samples](https://github.com/arun-gupta/javaee7-samples/issues/new) (and even fix them ;-) or in [WildFly](https://issues.jboss.org/browse/WFLY) and ([GlassFish](https://java.net/jira/browse/GLASSFISH)).
 
 ## Additional Goals
 4. Fix any of the [open issues](https://github.com/arun-gupta/javaee7-samples/issues?state=open).
