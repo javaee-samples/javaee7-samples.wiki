@@ -2,7 +2,9 @@ Welcome to Devoxx 2013 Hackergarten!
 
 Are you ready to learn Java EE 7 ? One of the easiest way is to create unit tests. And now you've the opportunity to help!
 
-[Java EE 7 Samples](http://github.com/arun-gupta/javaee7-samples) provide a comprehensive resource of Java EE 7 samples. Most of them have ``index.jsp`` that invoke ``TestServlet``. The actual usage of technology is in the ``processRequest`` (which is called from ``doGet``). The goal of this hackergarten is to convert each usage into one or more unit tests. Of course, you can add more unit tests too :)
+There is no better way to understand a technology than looking at simple _Hello World_ samples. [Java EE 7 Samples](http://github.com/arun-gupta/javaee7-samples) provide a comprehensive resource to under new and updated technologies in Java EE 7.
+
+Most of them have ``index.jsp`` that invoke ``TestServlet``. The actual usage of technology is in the ``processRequest`` (which is called from ``doGet``). The goal of this hackergarten is to convert each usage into one or more unit tests. Of course, you can add more unit tests too :)
 
 Instructions to run the sample are [explained here](https://github.com/arun-gupta/javaee7-samples/blob/master/README.md).
 
