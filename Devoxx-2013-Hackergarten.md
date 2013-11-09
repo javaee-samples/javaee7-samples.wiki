@@ -19,4 +19,10 @@ Instructions to run the sample on WildFly 8 and GlassFish 4 are [explained here]
 5. Try these samples in Eclipse and IntelliJ and update README.md.
 6. Improve/Add documentation.
 
+## Modus Operandi
+
+1. Assign an [issue](https://github.com/arun-gupta/javaee7-samples/issues?labels=hackergarten&page=1&state=open) to yourself. Feel free to pair program.
+2. Create unit tests for one sample and send a pull request.
+3. Once the pull request is merged, convert rest of the tests. Feel free to send intermediate pull requests.
+
 We can do more when we work together. Let the hacking begin!
