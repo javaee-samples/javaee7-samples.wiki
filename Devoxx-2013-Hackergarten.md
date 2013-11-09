@@ -14,7 +14,7 @@ Instructions to run the sample on WildFly 8 and GlassFish 4 are [explained here]
 3. Test them by running on WildFly beta2 snapshot and GlassFish 4.
 4. File bugs in [samples](https://github.com/arun-gupta/javaee7-samples/issues/new) (and even fix them ;-) or in [WildFly](https://issues.jboss.org/browse/WFLY) and ([GlassFish](https://java.net/jira/browse/GLASSFISH)).
 
-## Additional Goals
+### Additional Goals
 4. Fix any of the [open issues](https://github.com/arun-gupta/javaee7-samples/issues?state=open).
 5. Try these samples in Eclipse and IntelliJ and update README.md.
 6. Improve/Add documentation.
