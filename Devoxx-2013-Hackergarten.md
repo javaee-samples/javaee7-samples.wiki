@@ -12,7 +12,10 @@ Instructions to run the sample are [explained here](https://github.com/arun-gupt
 1. Create unit tests by converting ``TestServlet`` to JUnit tests. For the converted unit tests, delete ``index.jsp``, ``TestServlet``, and other related artifacts.
 2. Add new unit tests not covered by existing ``TestServlet``.
 3. Test them by running on WildFly beta2 snapshot ([JIRA](https://issues.jboss.org/browse/WFLY)) and GlassFish 4 ([JIRA](https://java.net/jira/browse/GLASSFISH)).
-4. Improve the documentation.
-5. Try these samples in Eclipse and IntelliJ.
+
+## Additional Goals
+4. Fix any of the [open issues](https://github.com/arun-gupta/javaee7-samples/issues?state=open).
+5. Try these samples in Eclipse and IntelliJ and update README.md.
+6. Improve/Add documentation.
 
 We can do more when we work together. Let the hacking begin!
