@@ -11,7 +11,7 @@ Instructions to run the sample on WildFly 8 and GlassFish 4 are [explained here]
 ## Expected Goals
 1. Create unit tests by converting ``TestServlet`` to JUnit tests. For the converted unit tests, delete ``index.jsp``, ``TestServlet``, and other related artifacts.
 2. Add new unit tests not covered by existing ``TestServlet``.
-3. Test them by running on WildFly beta2 snapshot and GlassFish 4. CI jobs for ([WildFly](https://arungupta.ci.cloudbees.com/job/Java%20EE%207%20Samples%20on%20WildFly-cb/)) and ([GlassFish](https://arungupta.ci.cloudbees.com/job/Java%20EE%207%20Samples%20on%20GlassFish-cb/)).
+3. Test them by running on WildFly beta2 snapshot and GlassFish 4. CI jobs for ([WildFly](https://arungupta.ci.cloudbees.com/job/Java%20EE%207%20Samples%20on%20WildFly-cb/)) and ([GlassFish](https://arungupta.ci.cloudbees.com/job/Java%20EE%207%20Samples%20on%20GlassFish-cb/)) polls the workspace every 15 minutes.
 4. File bugs in [samples](https://github.com/arun-gupta/javaee7-samples/issues/new) (and even fix them ;-) or in [WildFly](https://issues.jboss.org/browse/WFLY) and ([GlassFish](https://java.net/jira/browse/GLASSFISH)).
 
 ### Additional Goals
