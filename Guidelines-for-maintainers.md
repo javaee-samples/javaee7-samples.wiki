@@ -28,7 +28,7 @@ We already have too many railway tracks
 # Pulling the changes
 _**Note:** As we work with fork & pull-request strategy this is not really that relevant, but still worth mentioning_
 
-When team members work on the single branch and sync it regularly by using `git pull`, with the default git strategy we will end up with tons of unnecessary merge commits. This make the history quite messy. By using rebase we ensure that the commits are always re-applied so that the history stays linear and there is no pollution. The simplest to apply this approach is to use `git pull --rebase` flag. However it's quite tedious when we will be using it all the time. So instead we can ensure that `git pull` on master always use `rebase`:
+When team members work on the single branch and sync it regularly by using `git pull`, with the default git strategy we will end up with tons of unnecessary merge commits. This make the history quite messy. By using rebase we ensure that the commits are always re-applied so that the history stays linear and there is no pollution. The simplest way to apply this approach is to use `git pull --rebase` flag. However it's quite tedious when needed all the time. So instead we can ensure that `git pull` on master always use `rebase`:
 
 `$ git config branch.master.rebase true`
 
